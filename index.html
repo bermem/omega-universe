@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>OMEGA UNIVERSE SUPREME ∞</title>
+
+<style>
+
+body{
+background:#000;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-size:50px;
+}
+
+button{
+padding:12px;
+margin:6px;
+border-radius:10px;
+border:none;
+cursor:pointer;
+}
+
+.prompt{background:#6366f1}
+.model{background:#ec4899}
+.brand{background:#a855f7}
+.startup{background:#06b6d4}
+.story{background:#ef4444}
+.random{background:#f59e0b}
+
+textarea{
+width:90%;
+height:380px;
+margin-top:20px;
+border-radius:10px;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🌠 OMEGA UNIVERSE</h1>
+<p>OMNIVERSE SINGULARITY X SUPREME ∞</p>
+
+<button class="prompt" onclick="prompt()">Prompt</button>
+<button class="model" onclick="model()">Influencer</button>
+<button class="brand" onclick="brand()">Brand</button>
+<button class="startup" onclick="startup()">Startup</button>
+<button class="story" onclick="story()">Story</button>
+<button class="random" onclick="random()">Random</button>
+
+<br>
+
+<textarea id="output"></textarea>
+
+<script>
+
+function r(arr){
+return arr[Math.floor(Math.random()*arr.length)]
+}
+
+const creators=[
+"cinematic influencer",
+"fashion model creator",
+"digital celebrity",
+"luxury lifestyle creator"
+]
+
+const places=[
+"Maldives sunset beach",
+"Tokyo neon street",
+"Santorini cliff",
+"Bora Bora lagoon"
+]
+
+const styles=[
+"cinematic lighting",
+"ultra realistic photography",
+"fashion editorial",
+"8k photography"
+]
+
+function prompt(){
+document.getElementById("output").value=
+`${r(creators)} at ${r(places)}, ${r(styles)}, cinematic composition`
+}
+
+function model(){
+document.getElementById("output").value=
+"Create a digital influencer with personality, niche and social media strategy."
+}
+
+function brand(){
+document.getElementById("output").value=
+"Generate a luxury brand concept including story, audience and marketing."
+}
+
+function startup(){
+document.getElementById("output").value=
+"Generate a startup idea in the creator economy including product and revenue."
+}
+
+function story(){
+document.getElementById("output").value=
+"Create a cinematic story universe with characters and world building."
+}
+
+function random(){
+prompt()
+}
+
+</script>
+
+</body>
+</html>
